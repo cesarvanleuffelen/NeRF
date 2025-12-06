@@ -1,0 +1,5 @@
+models
+processed_data
+split1
+tissue_model.pth
+.DS_Store
